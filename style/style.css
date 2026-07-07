@@ -34,3 +34,52 @@ body {
     color: #00574a;
     text-decoration: underline;
 }
+
+.section-container{
+    display: flex;
+    justify-content: space-evenly;
+    justify-items: center;
+}
+
+.container-01{
+    border: 2px solid #00574a;
+    border-radius: 10px;
+    padding: 10px 50px 20px 38px;
+    margin-right: 2px;
+}
+
+.container-02{
+    border: 2px solid #00574a;
+    border-radius: 10px;
+    padding: 10px 50px 20px 50px;
+}
+
+.section-list-item li{
+    list-style: none;
+}
+
+.div-sec-01{
+    text-align: center;
+    border: 2px solid #00574a;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 20px;
+    max-width: 965px;
+    margin-left: 135px;
+}
+
+.div-sec-02{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+
+footer{
+    text-align: center;
+    border: 2px solid #00574a;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    max-width: 965px;
+    margin-left: 135px
+}
